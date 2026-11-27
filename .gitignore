@@ -1,0 +1,14 @@
+# Built release archives
+dist/
+
+# Installer backups created inside the game folder
+*.bak_coop
+*.bak-*
+
+# Game logs
+coop_log.txt
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
